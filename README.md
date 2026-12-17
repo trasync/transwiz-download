@@ -1,5 +1,9 @@
 # Transwiz 1.19 Download for Windows — User Profile Migration Tool
 
+![version](https://img.shields.io/badge/version-1.19.1099-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-2.8_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Transwiz packages a Windows user profile into one compressed file and restores it on another machine under a new account name. The package carries the profile folder, the NTUSER.DAT hive, application data, mapped drives and printer connections; on restore the tool writes the files back, loads the hive and rewrites the profile paths for the new SID. Local and domain accounts are both handled, including a profile moved to a machine joined to a different domain. The wizard walks through source, destination and password, and the same operations run from the command line for scripted rollouts.
 
 The archive is a standard zip file, not a proprietary container. That single decision explains most of the tool's behaviour: a large profile is split into volumes with `.z01`, `.z02` and similar suffixes, the archive can be opened by any zip utility for inspection, and the same file moves a profile between 32-bit and 64-bit Windows. On restore Transwiz unpacks the files, mounts the saved registry hive, rewrites the shell folders and file associations, and assigns the result to the account you name.
@@ -17,14 +21,6 @@ The archive is a standard zip file, not a proprietary container. That single dec
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Free for personal use |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **Transwiz 1.19.1099** | 2.8 MB | [Download](https://www.forensit.com/Downloads/Transwiz.msi) |
-
-The MSI comes from the developer's download folder and installs without a bundled offer.
 
 ## Works with
 
