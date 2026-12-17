@@ -9,7 +9,7 @@ Transwiz packages a Windows user profile into one compressed file and restores i
 The archive is a standard zip file, not a proprietary container. That single decision explains most of the tool's behaviour: a large profile is split into volumes with `.z01`, `.z02` and similar suffixes, the archive can be opened by any zip utility for inspection, and the same file moves a profile between 32-bit and 64-bit Windows. On restore Transwiz unpacks the files, mounts the saved registry hive, rewrites the shell folders and file associations, and assigns the result to the account you name.
 
 <p align="center">
-  <a href="https://github.com/traquill/Transwiz/releases/tag/v1.19.1099">
+  <a href="https://www.forensit.com/Downloads/Transwiz.msi">
     <img src="https://img.shields.io/badge/DOWNLOAD-Transwiz_1.19.1099-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Transwiz">
   </a>
 </p>
